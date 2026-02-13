@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente local
+.env
+.env.*
+*.local
+
+# Saidas com dados sensiveis
+resultado_emails.json
+resultado_emails.csv
+
+# Variacoes de export
+*.xlsx
+*.xls
